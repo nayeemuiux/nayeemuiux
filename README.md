@@ -1,7 +1,7 @@
 <h1 align="left">Hi, I'm Nayeem Ferdous 👋</h1>
 
 <p align="left">
-  <b>UX Engineer & Motion Designer</b> at Nerddevs Ltd · Dhaka, Bangladesh<br/>
+  <b>UX Engineer & 2D Animator</b> at Nerddevs Ltd · Dhaka, Bangladesh<br/>
   I design interfaces, then build and animate them, so the thing that ships feels exactly like the thing that was designed.
 </p>
 

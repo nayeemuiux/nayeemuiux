@@ -17,7 +17,7 @@
 ### What I do
 
 - 🎨 **Product & UI/UX design**: research, flows, wireframes and high-fidelity UI in Figma, backed by real design systems
-- 💻 **Frontend engineering**: turning designs into responsive, accessible React interfaces
+- 💻 **Frontend engineering**: turning designs into responsive, accessible web interfaces
 - 🎞️ **Motion & interaction**: micro-interactions, Lottie and web animation that explain, not just decorate
 - 📚 **EdTech**: learning experiences that keep students engaged and moving forward
 - 📣 **Visual direction**: brand, ad creatives and social content with one consistent voice
@@ -25,7 +25,7 @@
 ### Toolkit
 
 **Design** &nbsp; Figma · Adobe After Effects · Illustrator · Photoshop · Lottie
-**Build** &nbsp; HTML · CSS · JavaScript · TypeScript · React · Next.js · Tailwind CSS
+**Build** &nbsp; HTML · CSS · JavaScript · Tailwind CSS
 **Motion** &nbsp; GSAP · Framer Motion · CSS animation
 
 ### Right now
